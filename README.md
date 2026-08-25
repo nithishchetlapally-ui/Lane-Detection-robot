@@ -12,7 +12,7 @@ arithmetic to turn two lines into a steering angle.
 I wanted to actually understand what the car was reacting to. With a trained
 model, when the car swerves you get to stare at a black box. With Canny and
 Hough you can dump the intermediate frames and see exactly which edge it latched
-onto — usually a shadow, a floor seam, or the reflection of a ceiling light.
+onto which usually a shadow, a floor seam, or the reflection of a ceiling light.
 Most of the work on this project was fighting those false positives, and that
 debugging is only possible when every stage is inspectable.
 
@@ -66,8 +66,8 @@ Full lock at speed just spun the car out.
 | `motor.py` | `Motor` with direction pin + PWM, and a safety speed scaler |
 | `pwm.py` | PWM channel control over I2C |
 | `i2c.py` | I2C wrapper for the robot hat's microcontroller |
-| `find_center.py` | Steering calibration — sweeps pulse widths so you can read off left/centre/right |
-| `calibrate_camera.py` | Camera pan/tilt calibration — snapshot, adjust, repeat |
+| `find_center.py` | Steering calibration - sweeps pulse widths so you can read off left/centre/right |
+| `calibrate_camera.py` | Camera pan/tilt calibration - snapshot, adjust, repeat |
 | `docs/hardware.md` | Wiring, pin map, and the control API |
 | `smbus2-*.whl` | Bundled so the car can install its own dependency with no network |
 
@@ -140,4 +140,4 @@ a Jupyter kernel holding the camera open is a nuisance on a headless Pi.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
