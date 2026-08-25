@@ -1,0 +1,7 @@
+# Install on the Raspberry Pi.
+# smbus2 is also bundled as a wheel in this repo for offline installs —
+# i2c.py falls back to it automatically if the import fails.
+opencv-python
+numpy
+RPi.GPIO
+smbus2
