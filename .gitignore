@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Calibration snapshots written by calibrate_camera.py
+cam_check_*.jpg
+
+# Recorded runs / debug frames
+*.avi
+*.mp4
+debug_frames/
+
+# OS noise
+.DS_Store
+Thumbs.db
